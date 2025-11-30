@@ -101,3 +101,4 @@ Curso: Análise e Desenvolvimento de Sistemas
 - Todos os testes da Parte 2 foram repetidos após a refatoração.  
 - Validação de valores negativos ou zero foi adicionada nesta etapa.  
 - Toda a documentação pedida está dentro da pasta `docs/`.  
+Projeto organizado em módulos, usando structs, headers e funções separadas. Implementado conforme requisitos da etapa 3.
