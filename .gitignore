@@ -1,0 +1,14 @@
+# Compilados
+*.exe
+*.o
+*.out
+
+# VSCode
+.vscode/
+
+# ZIP
+*.zip
+
+# Sistema Windows
+desktop.ini
+Thumbs.db

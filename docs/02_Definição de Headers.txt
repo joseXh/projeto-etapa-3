@@ -1,0 +1,15 @@
+Definição de Headers
+
+Header: entrada.h
+Contém as declarações das funções relacionadas a entrada de dados.
+
+Header: processamento.h
+Contém as funções de cálculo e lógica interna.
+
+Header: saida.h
+Contém a função responsável por mostrar o resumo na tela.
+
+Header: tipos.h
+Guarda a struct Financas e a constante LIMITE.
+
+Todos os headers têm include guard para evitar múltiplas inclusões.

@@ -1,0 +1,12 @@
+Análise de refatoração
+
+Na parte 2 o código estava todo em um único arquivo e com funções misturadas. 
+A refatoração foi feita para separar melhor as responsabilidades e deixar o código mais organizado.
+
+Foram identificados pontos principais de melhoria:
+- repetição de código na parte de leitura de valores
+- tudo concentrado no main.c
+- ausência de uma struct para agrupar os dados financeiros
+- processamento, entrada e saída misturados
+
+Com a refatoração, o código ficou dividido em módulos e mais fácil de entender.

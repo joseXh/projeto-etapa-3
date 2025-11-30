@@ -1,0 +1,20 @@
+Estrutura dos módulos
+
+Módulo: entrada
+Arquivos: entrada.c / entrada.h
+Funções: lerValorPositivo, adicionarGanho, adicionarDespesa
+Responsabilidade: coletar dados digitados pelo usuário e validar valores.
+
+Módulo: processamento
+Arquivos: processamento.c / processamento.h
+Funções: calcularTotal, calcularLucro
+Responsabilidade: realizar cálculos e processamento interno.
+
+Módulo: saída
+Arquivos: saida.c / saida.h
+Funções: mostrarResumo
+Responsabilidade: exibir resultados para o usuário.
+
+Módulo: tipos
+Arquivos: tipos.h
+Responsabilidade: armazenar definições de struct e constantes usadas em todo o sistema.

@@ -1,0 +1,91 @@
+Tabela de testes
+
+Caso 1 – Adicionar ganho simples
+Ação: inserir 1, depois valor 100
+Esperado: “Ganho adicionado”
+Obtido: "Ganho adicionado"
+
+
+Caso 2 – Adicionar despesa realizada
+Ação: inserir 2, depois 50
+Esperado: "Despesa adicionada"
+Obtido: "Despesa adicionada"
+
+
+Caso 3 – Mostrar resumo com poucos dados
+Ação: inserir um ganho e uma despesa e depois opção 4
+Esperado: "cálculo correto"
+Obtido: Cálculo correto de 100 de ganhos - 50 de despesas
+
+
+Caso 4 – Entrada inválida no menu
+Ação: digitar número inválido na opção do menu
+Esperado: mensagem “Entrada inválida, tente novamente.”
+Obtido: "Entrada inválida, tente novamente."
+
+Caso 4.2 - Entrada inválida no menu
+Ação: digitar uma letra inválida na opção menu
+Esperado: mensagem "Entrada inválida, tente novamente."
+Obtido: O menu não reconhece e começa a se repetir infinitamente
+Problema: Acho que ainda não aprendemos uma forma de colocar letras como entrada inválida.
+Solução: Não encontrada.
+
+Caso 5 – Despesas futuras
+Ação: inserir opção 3 e depois valor de 51
+Esperado: somar 51+50 de despesas e subtrair os ganhos, resultando em saldo negativo
+Obtido: Resumo financeiro correto com resultado de saldo negativo
+
+
+Caso 6 – Resumo sem dados
+Ação: abrir programa e escolher opção 4 sem inserir nada
+Esperado: Exibir todos os valores como 0
+Obtido: Exibiu todos os valores como 0
+
+
+Caso 7 – Valores negativos ou zero
+Ação: tentar inserir -50 ou 0 em ganho ou despesa
+Esperado: rejeitar valor e pedir novamente
+Obtido: Ganho adicionado de -50 / ganho adicionado de 0
+Problema: O sistema não deveria aceitar, terei que mexer no código
+Solução: Adicionei uma nova função em adicionar Ganho e adicionar despesa que não deixa o sistema adicionar valores menor que 0.
+
+Caso 7.2 - Valores negativos ou zero
+Ação: tentar inserir -50 ou 0 em ganho ou despesa
+Esperado: rejeitar valor e pedir novamente
+Obtido: "Valor invalido. O ganho deve ser maior que zero."
+
+Caso 8 - Adicionar valor gigantesco
+Ação: tentar inserir 700000000000000000 em ganho
+Esperado: Adicionar o valor em ganhos
+Obtido: inseri 700000000000000000 e o sistema entendeu o valor como 70000002337446297
+Problema: Não tenho ideia do motivo disso acontecer.
+Solução: Desconhecida
+
+
+--------------------------------------------------
+
+Testes Parte 3 – Verificação após refatoração
+
+
+Todos os testes usados na Parte 2 foram repetidos após
+a refatoração e reorganização do código em múltiplos
+módulos (entrada, processamento, saída e struct).
+
+Resultados:
+
+- Caso 1: comportamento idêntico ao anterior.
+- Caso 2: comportamento idêntico ao anterior.
+- Caso 3: cálculos permanecem corretos.
+- Caso 4: opção inválida continua tratada da mesma forma.
+- Caso 4.2: comportamento igual, scanf continua não aceitando letras.
+- Caso 5: despesas futuras funcionando normalmente.
+- Caso 6: resumo sem dados exibe tudo como zero.
+- Caso 7 e Caso 7.2: validação de valores negativos funciona com a função nova.
+- Caso 8: valores muito grandes continuam dando a mesma coisa.
+
+Conclusão:
+A refatoração não alterou o funcionamento original do
+programa. Todos os testes da parte 2 foram reexecutados
+e tiveram o mesmo resultado.
+
+

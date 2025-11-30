@@ -1,0 +1,14 @@
+Definição de Structs
+
+Struct: Financas
+Descrição: agrupa todos os dados financeiros do sistema em um único lugar.
+
+Campos:
+- float ganhos[LIMITE]: lista de valores de ganhos.
+- float despesas_realizadas[LIMITE]: lista de despesas já pagas.
+- float despesas_futuras[LIMITE]: lista de despesas que ainda vão acontecer.
+- int qtd_ganhos: quantidade de ganhos cadastrados.
+- int qtd_realizadas: quantidade de despesas realizadas.
+- int qtd_futuras: quantidade de despesas futuras.
+
+Essa struct substitui várias variáveis separadas e facilita o gerenciamento dos dados.
