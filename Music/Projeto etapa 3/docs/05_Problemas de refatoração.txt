@@ -1,0 +1,17 @@
+Problemas de refatoração
+
+Principais problemas encontrados durante a refatoração:
+
+1. Código repetido na leitura de valores.
+   Solução: criação da função lerValorPositivo.
+
+2. Mistura de lógica, impressão e entrada em um único arquivo.
+   Solução: separação por módulos (entrada, processamento, saída).
+
+3. Muitas variáveis soltas no código.
+   Solução: criação da struct Financas para organizar tudo.
+
+4. Falta de organização geral nos arquivos.
+   Solução: criação das pastas src, include e docs.
+
+Todos os problemas foram resolvidos sem alterar o funcionamento original.

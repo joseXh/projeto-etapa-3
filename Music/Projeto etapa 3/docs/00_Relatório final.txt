@@ -1,0 +1,19 @@
+O projeto foi finalizado com a refatoração pedida na parte 3. 
+O código agora está dividido em módulos, usa struct para organizar os dados e está mais fácil de entender e manter.
+
+Desafios:
+- reorganizar tudo sem quebrar a lógica da parte 2
+- separar corretamente as responsabilidades
+- decidir o que deveria ir em cada módulo
+
+Aprendizados:
+- importância da modularização em C
+- como usar headers de forma correta
+- como criar uma struct funcional e prática
+- como evitar repetição de código
+
+Melhorias futuras:
+- salvar dados em arquivo
+- adicionar categorias para despesas e ganhos
+- criar relatórios mais completos
+

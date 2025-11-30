@@ -1,0 +1,23 @@
+Tabela de bugs
+
+
+BUG-01
+Descrição: O sistema aceitava valores negativos ou zero ao adicionar ganhos/despesas.
+
+Comportamento original: "Ganho adicionado" com valor negativo/zero.
+Correção aplicada: Adicionada validação dentro de adicionarGanhos e adicionarDespesas:
+    if (valor <= 0) { printf("Valor inválido. ...\n"); return; }
+Status: Corrigido
+
+
+BUG-02 
+Descrição: O sistema não reconhece letrar como valor inválido e repete infinitamente o menu
+Correção aplicada: Com meu conhecimento atual não consegui descobrir uma solução adequada.
+Status: Não Corrigido
+
+BUG-03
+Descrição: Adicionei um valor exorbitante (700000000000000000) na função ganhos, o sistema adicionou um número diferente (70000002337446297)
+Correção aplicada: Também não sei resolver ;-;
+Status: Não Corrigido
+
+
